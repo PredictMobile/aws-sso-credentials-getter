@@ -10,8 +10,9 @@
         "ssocred": "./bin/index.js"
     },
     "scripts": {
-        "fix": "yarn prettier --write .",
-        "format": "yarn fix"
+        "fix": "npm exec -- prettier --write .",
+        "format": "npm run fix",
+        "test": "vitest run"
     },
     "lint-staged": {
         "*.{js,json,md}": [
@@ -19,7 +20,7 @@
         ]
     },
     "dependencies": {
-        "aws-sdk": "^2.849.0",
+        "@aws-sdk/client-sso": "^3.391.0",
         "commander": "^11.0.0",
         "ini": "^2.0.0"
     },
@@ -27,7 +28,8 @@
         "husky": "^8.0.1",
         "lint-staged": "^13.0.3",
         "prettier": "^2.2.1",
-        "prettier-plugin-packagejson": "^2.2.10"
+        "prettier-plugin-packagejson": "^2.2.10",
+        "vitest": "^2.0.0"
     },
     "preferGlobal": true,
     "pkg": {
